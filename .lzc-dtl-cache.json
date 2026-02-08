@@ -1,0 +1,30 @@
+{
+  "name": "mBlog",
+  "package": "xyz.mxue.mblog",
+  "description": "mBlog (mtons blog) 是一款开源免费的 Java 博客系统，是一个简单、大气、美观、响应式设计的多人博客系统，基于 MySQL 数据库；具有性能优异、简单实用、安全稳定、支持全文检索的特点。",
+  "homepage": "https://github.com/kingwrcy/mblog-backend",
+  "author": "mblog-backend",
+  "app_features": [],
+  "subdomain": "mblog",
+  "version": "0.0.1",
+  "iconPath": "icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "mblog_10321_38321": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_kingwrcy_mblog_latest": {
+    "originalImage": "kingwrcy/mblog:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/kingwrcy/mblog:8dfe5527a5daaae1",
+    "timestamp": "2025-02-20T12:02:56.243Z"
+  },
+  "mblog_volume_/opt/mblog_action": "emptyDir",
+  "mblog_volume_/opt/mblog_location": "app_data"
+}

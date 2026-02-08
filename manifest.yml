@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: mBlog
+package: xyz.mxue.mblog
+version: 0.0.1
+description: mBlog (mtons blog) 是一款开源免费的 Java 博客系统，是一个简单、大气、美观、响应式设计的多人博客系统，基于
+  MySQL 数据库；具有性能优异、简单实用、安全稳定、支持全文检索的特点。
+homepage: https://github.com/kingwrcy/mblog-backend
+author: mblog-backend
+application:
+  subdomain: mblog
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://mblog.xyz.mxue.mblog.lzcapp:38321/
+services:
+  mblog:
+    image: registry.lazycat.cloud/mxuexxmy/kingwrcy/mblog:8dfe5527a5daaae1
+    environment:
+      - DB_TYPE=-sqlite
+    binds:
+      - /lzcapp/var/mblog:/opt/mblog

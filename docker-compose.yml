@@ -1,0 +1,10 @@
+services:
+  mblog:
+    image: kingwrcy/mblog:latest
+    container_name: mblog-backend
+    environment:
+      - DB_TYPE=-sqlite  
+    volumes:
+      - ./mblog:/opt/mblog
+    ports:
+      - "10321:38321"
